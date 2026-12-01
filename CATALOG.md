@@ -34,3 +34,4 @@ A collection of small, functional software projects.
 | 2026-11-28 | [Markdown Table Formatter](projects/2026-11-28-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-11-29 | [Markdown Table Formatter](projects/2026-11-29-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-11-30 | [Markdown Table Formatter](projects/2026-11-30-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
+| 2026-12-02 | [Markdown Table Formatter](projects/2026-12-02-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
