@@ -37,3 +37,4 @@ A collection of small, functional software projects.
 | 2026-12-02 | [Markdown Table Formatter](projects/2026-12-02-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-03 | [Markdown Table Formatter](projects/2026-12-03-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-04 | [Markdown Table Formatter](projects/2026-12-04-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
+| 2026-12-05 | [JSON Patch Kit](projects/2026-12-05-json-patch-kit) | A zero-dependency RFC 6902 JSON Patch and RFC 6901 JSON Pointer implementation with diff generation, patch application, and pointer inspection. | Python 3 (Standard Library) | Passing |
