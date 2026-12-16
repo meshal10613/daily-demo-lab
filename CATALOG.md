@@ -43,3 +43,4 @@ A collection of small, functional software projects.
 | 2026-12-09 | [Markdown Table Formatter](projects/2026-12-09-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-11 | [SemVer Toolkit](projects/2026-12-11-semver-toolkit) | A zero-dependency Semantic Versioning 2.0.0 parser, comparator, bump calculator, and range evaluator CLI. | Python 3 (Standard Library) | Passing |
 | 2026-12-15 | [HAR Analyzer](projects/2026-12-15-har-analyzer) | Inspect, summarize, and profile HTTP Archive (.har) files with performance metrics, domain breakdowns, and terminal waterfalls. | Python 3 (Standard Library) | Passing |
+| 2026-12-16 | [Markdown Table Formatter](projects/2026-12-16-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
