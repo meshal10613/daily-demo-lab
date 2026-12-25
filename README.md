@@ -12,6 +12,7 @@ All projects are indexed in [**`CATALOG.md`**](CATALOG.md).
 
 | Date | Project | Technology | Status |
 | :--- | :--- | :--- | :--- |
+| **2026-12-25** | [Markdown Table Formatter](projects/2026-12-25-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-24** | [Markdown Table Formatter](projects/2026-12-24-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-23** | [Markdown Table Formatter](projects/2026-12-23-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-21** | [Markdown Table Formatter](projects/2026-12-21-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |
