@@ -50,3 +50,4 @@ A collection of small, functional software projects.
 | 2026-12-23 | [Markdown Table Formatter](projects/2026-12-23-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-24 | [Markdown Table Formatter](projects/2026-12-24-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-25 | [Markdown Table Formatter](projects/2026-12-25-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
+| 2026-12-26 | [CSV Lens - Tabular Data Profiler](projects/2026-12-26-csv-lens) | Zero-dependency CLI and library for profiling CSV datasets with automatic type inference, descriptive statistics, ASCII distribution histograms, and correlation analysis. | Python 3 (Standard Library) | Passing |
