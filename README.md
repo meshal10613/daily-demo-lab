@@ -12,6 +12,7 @@ All projects are indexed in [**`CATALOG.md`**](CATALOG.md).
 
 | Date | Project | Technology | Status |
 | :--- | :--- | :--- | :--- |
+| **2026-12-30** | [cURL Craft](projects/2026-12-30-curl-craft) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-29** | [Markdown Table Formatter](projects/2026-12-29-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-28** | [TaskDAG - Workflow & Dependency Graph Runner](projects/2026-12-28-task-dag) | Python 3 (Standard Library) | Passing ✅ |
 | **2026-12-27** | [Markdown Table Formatter](projects/2026-12-27-markdown-table-formatter) | Python 3 (Standard Library) | Passing ✅ |

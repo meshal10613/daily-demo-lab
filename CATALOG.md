@@ -54,3 +54,4 @@ A collection of small, functional software projects.
 | 2026-12-27 | [Markdown Table Formatter](projects/2026-12-27-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
 | 2026-12-28 | [TaskDAG - Workflow & Dependency Graph Runner](projects/2026-12-28-task-dag) | A lightweight DAG workflow orchestrator with cycle detection, topological staging, ASCII visualization, and execution engine. | Python 3 (Standard Library) | Passing |
 | 2026-12-29 | [Markdown Table Formatter](projects/2026-12-29-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
+| 2026-12-30 | [cURL Craft](projects/2026-12-30-curl-craft) | Parse, inspect, and transpile cURL commands into clean Python (urllib & requests), JavaScript Fetch, and structured JSON. | Python 3 (Standard Library) | Passing |
