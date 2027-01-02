@@ -57,3 +57,4 @@ A collection of small, functional software projects.
 | 2026-12-30 | [cURL Craft](projects/2026-12-30-curl-craft) | Parse, inspect, and transpile cURL commands into clean Python (urllib & requests), JavaScript Fetch, and structured JSON. | Python 3 (Standard Library) | Passing |
 | 2026-12-31 | [HexLens](projects/2026-12-31-hex-lens) | CLI binary inspection and hexdump utility with entropy calculation, magic byte detection, string extraction, and pattern search. | Python 3 (Standard Library) | Passing |
 | 2027-01-01 | [Markdown Table Formatter](projects/2027-01-01-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
+| 2027-01-02 | [Markdown Table Formatter](projects/2027-01-02-markdown-table-formatter) | CLI and library to parse, format, column-align, and sort Markdown tables. | Python 3 (Standard Library) | Passing |
